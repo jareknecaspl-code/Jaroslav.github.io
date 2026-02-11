@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Překlady Česko-Rusky</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 20px 10px;
+      text-align: center;
+    }
+    section {
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+      background-color: white;
+      margin-top: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #4CAF50;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #f2f2f2;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #f2f2f2;
+      margin-top: 20px;
+    }
+    a {
+      color: #4CAF50;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Překlady mezi češtinou a ruštinou</h1>
+  <p>Rychle, spolehlivě, srozumitelně</p>
+</header>
+
+<section>
+  <h2>Příklad překladů</h2>
+  <table>
+    <tr>
+      <th>Česky</th>
+      <th>Rusky</th>
+    </tr>
+    <tr>
+      <td>Dobrý den</td>
+      <td>Добрый день</td>
+    </tr>
+    <tr>
+      <td>Děkuji</td>
+      <td>Спасибо</td>
+    </tr>
+    <tr>
+      <td>Jak se máte?</td>
+      <td>Как дела?</td>
+    </tr>
+    <tr>
+      <td>Na shledanou</td>
+      <td>До свидания</td>
+    </tr>
+  </table>
+</section>
+
+<section>
+  <h2>Ceník</h2>
+  <p>Cena za překlad: <strong>350 Kč / 300 slov</strong></p>
+</section>
+
+<section>
+  <h2>Kontakt</h2>
+  <p>Telefon: +420 736 690 980</p>
+  <p>Email: <a href="mailto:jareknecas.pl@seznam.cz">tvujemail@domena.cz</a></p>
+</section>
+
+<footer>
+  &copy; 2026 Jaroslav Nečas. Všechna práva vyhrazena.
+</footer>
+
+</body>
+</html>
